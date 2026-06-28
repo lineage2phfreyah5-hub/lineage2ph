@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lineage 2 Philippines - Freya H5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL FIX (tanggal black sa kanan) */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: url('middle-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+}
+
+.navbar h1 {
+    font-family: 'Cinzel', serif;
+    color: #ffffff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('background.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.8));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    transform: translateY(80px);
+}
+
+/* 🔥 PINOY STYLE TITLE */
+.hero h2 {
+    font-size: 54px;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 3px;
+
+    background: linear-gradient(90deg,
+        #0038a8,   /* blue */
+        #ce1126,   /* red */
+        #fcd116,   /* yellow */
+        #ffffff
+    );
+
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: pinoyGlow 6s linear infinite;
+}
+
+@keyframes pinoyGlow {
+    0% { background-position: 0% }
+    100% { background-position: 300% }
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* BUTTON */
+.btn {
+    padding: 15px 45px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+
+    background: linear-gradient(45deg,#0038a8,#ce1126);
+    color: white;
+
+    display: inline-block;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+/* DISCORD */
+.discord-float {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #5865F2;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    z-index: 2000;
+}
+
+/* SECTION */
+.section {
+    position: relative;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    top: 0;
+    left: 0;
+}
+
+.section * {
+    position: relative;
+    z-index: 1;
+}
+
+/* SECTION TITLE */
+.section h2 {
+    margin-bottom: 50px;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+
+    color: #fcd116; /* yellow highlight */
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(180deg,#020617,#020617);
+    padding: 30px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #fcd116;
+    box-shadow: 0 0 15px rgba(252,209,22,0.4);
+}
+
+/* COMING SOON */
+.coming-soon {
+    background: rgba(0,0,0,0.85);
+    padding: 100px 20px;
+    text-align: center;
+    border-top: 2px solid #ce1126;
+}
+
+.coming-soon h2 {
+    font-size: 55px;
+    font-family: 'Cinzel', serif;
+    color: #ce1126;
+}
+
+/* BOTTOM */
+.bottom-bg {
+    position: relative;
+    height: 70vh;
+    background: url('bottom-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.bottom-bg::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.bottom-content {
+    position: relative;
+    z-index: 1;
+}
+
+.bottom-content h2 {
+    font-size: 42px;
+    font-family: 'Cinzel', serif;
+    color: #0038a8;
+}
+
+/* FOOTER */
+footer {
+    padding: 25px;
+    text-align: center;
+    background: rgba(0,0,0,0.9);
+    color: #777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="https://discord.gg/d8whZ3aCqU" target="_blank" class="discord-float">
+    Discord
+</a>
+
+<div class="navbar">
+    <h1>L2 Philippines</h1>
+</div>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>LINEAGE 2 FREYA H5</h2>
+        <p>Classic MMORPG Experience • Philippine Community</p>
+        <a href="#" class="btn">PLAY NOW</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>SERVER FEATURES</h2>
+    <div class="grid">
+        <div class="card">Classic Freya H5 Gameplay</div>
+        <div class="card">No Pay-to-Win System</div>
+        <div class="card">Epic PvP & Siege Wars</div>
+        <div class="card">Raid Boss System</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>SERVER INFORMATION</h2>
+    <div class="grid">
+        <div class="card">Chronicle: Freya H5</div>
+        <div class="card">Low Rate Server</div>
+        <div class="card">Balanced Economy</div>
+        <div class="card">Active PH Community</div>
+    </div>
+</section>
+
+<div class="coming-soon">
+    <h2>COMING SOON</h2>
+    <p>Server is not yet live. Stay tuned for the official launch!</p>
+</div>
+
+<section class="bottom-bg">
+    <div class="bottom-content">
+        <h2>Prepare for Battle</h2>
+        <p>Forge your destiny in Lineage 2 Freya H5.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lineage 2 Philippines</p>
+</footer>
+
+</body>
+</html>
